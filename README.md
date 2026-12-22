@@ -1,1 +1,1 @@
-# Internet-Usage-pecific-policy
+# Internet-Usage specific policy writing
